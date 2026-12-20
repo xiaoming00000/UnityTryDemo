@@ -11,8 +11,8 @@ TagManager:
   - 
   - Water
   - UI
-  - 
-  - 
+  - PlatForm
+  - Player
   - 
   - 
   - 
@@ -40,4 +40,25 @@ TagManager:
   m_SortingLayers:
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: BackBackBackground
+    uniqueID: 1636967805
+    locked: 0
+  - name: BackBackground
+    uniqueID: 1304882357
+    locked: 0
+  - name: Background
+    uniqueID: 1251951173
+    locked: 0
+  - name: Midground
+    uniqueID: 2016130947
+    locked: 0
+  - name: Foreground
+    uniqueID: 700398215
+    locked: 0
+  - name: ForeForeground
+    uniqueID: 3462358715
+    locked: 0
+  - name: ForeForeForeground
+    uniqueID: 1180119071
     locked: 0
